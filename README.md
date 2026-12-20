@@ -74,6 +74,7 @@ Master the basics of SQL (Structured Query Language) for querying and managing r
 **Documentation & Reading:**
 - https://www.w3schools.com/sql/
 - https://sqlbolt.com/
+- https://sql.sb/en/sql/
 - https://www.udacity.com/course/sql-for-data-analysis--ud198
 
 ---
